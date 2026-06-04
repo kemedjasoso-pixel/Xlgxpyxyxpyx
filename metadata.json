@@ -1,0 +1,6 @@
+{
+  "name": "Safe Notes",
+  "description": "Safe and secure notes and lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
